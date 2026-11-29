@@ -1,0 +1,53 @@
+[
+    {
+        "titel": "WebWizz",
+        "samenvatting": "Een netwerk opbouw.",
+        "afbeelding": "images/SfeerAfbeelding2.png",
+        "alt": "Een Raspberry Pi met een netwerkkabel",
+        "link": "project-webwizz.html"
+    },
+
+    {
+       "titel": "",
+       "samenvatting": "De nieuwste projecten komen weldra online.",
+       "afbeelding": "images/SfeerAfbeelding2.png",
+       "alt": "",
+       "link": "project2.html"
+    },
+
+    {
+        "titel": "",
+        "samenvatting": "De nieuwste projecten komenweldra online.",
+        "afbeelding": "images/SfeerAfbeelding2.png",
+        "alt": "",
+        "link": "project3.html"
+    },
+
+    {
+        "titel": "",
+        "samenvatting": "De nieuwste projecten komen weldra online.",
+        "afbeelding": "images/SfeerAfbeelding2.png",
+        "alt": "",
+        "link": "project4.html"
+    },
+
+    {
+        "titel": "Mijn portfoliowebsite",
+        "samenvatting": "De website die je nu bekijkt, gemaakt met HTML, Tailwind en een beetje JavaScript.",
+        "afbeelding": "images/SfeerAfbeelding2.png",
+        "alt": "De startpagina van mijn portfolio",
+        "link": "project-portfolio.html"
+    },
+
+    {
+        "titel": "",
+        "samenvatting": "De nieuwste projecten komen weldra online.",
+        "afbeelding": "images/SfeerAfbeelding2.png",
+        "alt": "",
+        "link": "project6.html"  
+    }       
+
+
+
+
+]
