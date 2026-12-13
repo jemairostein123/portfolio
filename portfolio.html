@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="nl-BE">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jamaihro Stein - Portfolio pagina van een student systeem- en netwerkbeheer</title>
+    <meta name="description" content="Portfolio pagina van Jamaihro Stein, student systeem- en netwerkbeheer aan AP Hogeschool. Bekijk mijn projecten en neem contact op.">
+    <link rel="canonical" href="https://jamaihro-stein.netlify.app/portfolio.html">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="nl_BE">
+    <meta property="og:site_name" content="Jamaihro Stein">
+    <meta property="og:title" content="Jamaihro Stein — portfolio pagina met de projecten van een student systeem- en netwerkbeheer">
+    <meta property="og:description" content="Ontdek de projecten van Jamaihro Stein, student Systeem- en Netwerkbeheer aan AP Hogeschool, van netwerkopbouw tot webdesign.">
+    <meta property="og:url" content="https://jamaihro-stein.netlify.app/portfolio.html">
+    <meta property="og:image" content="https://jamaihro-stein.netlify.app/images/og-image.jpg">
+    <meta property="og:image:alt" content="Jamaihro Stein, student systeem- en netwerkbeheer, met de tekst Portfolio">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/tailwind.css">
+    <script defer src="js/portfolio.js"></script>
+    <script defer src="js/menu.js"></script>
+    <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="icon" href="icon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <script defer src="js/dark-mode.js"></script>
+</head>
+<body class="max-w-8xl mx-auto font-mono dark:bg-gray-900 dark:text-white">
+    <div class="px-4">
+
+        <header class="px-4 py-3 flex flex-wrap items-center bg-gray-200 dark:bg-gray-900 dark:text-white justify-between m4">
+                <div class="flex items-center gap-4">
+                    <img
+                    src="images/logo.png"
+                    alt="Logo-Foto"
+                    width="1200"
+                    height="800"
+                    class="size-24 rounded-full object-cover"
+                    />
+                </div>
+
+                <input type="checkbox" id="menu-knop" class="peer sr-only">
+                <label for="menu-knop" class="cursor-pointer rounded-lg border border-black px-3 py-2 peer-focus-visible:outline-2 md:hidden"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5"/>
+                    </svg>
+                </label>
+
+            <nav aria-label="Hoofdmenu" class="hidden w-full rounded-lg peer-checked:block md:block md:w-auto dark:bg-black dark:text-white">
+
+                <ul class="flex flex-col md:flex-row md:gap-2 gap-x-6 gap-y-2">
+                    <li>
+                        <a href="index.html" class="block px-3 py-2 rounded-lg hover:bg-blue-500">Home</a>
+                    </li>
+
+                    <li class="group relative">
+                        <a href="portfolio.html" aria-current="page" class="block px-3 py-2 rounded-lg hover:bg-blue-500">Portfolio</a>
+                        <ul class="absolute left-0 top-full z-10 hidden min-w-56 rounded-lg dark:bg-black dark:text-white border border-gray-300 bg-white p-2 shadow group-hover:block group-focus-within:block">
+                            <li><a href="project-webwizz.html" class="block rounded px-3 py-2 font-bold dark:bg-black dark:text-white dark:hover:bg-black hover:bg-gray-100">WebWiz</a></li>
+                            <li><a href="project2.html" class="block rounded px-3 py-2 text-blue-700 dark:bg-black dark:text-white dark:hover:bg-black underline hover:bg-gray-100">Project 2</a></li>
+                            <li><a href="project3.html" class="block rounded px-3 py-2 text-blue-700 dark:bg-black dark:text-white dark:hover:bg-black underline hover:bg-gray-100">Project 3</a></li>
+                            <li><a href="project4.html" class="block rounded px-3 py-2 text-blue-700 dark:bg-black dark:text-white dark:hover:bg-black underline hover:bg-gray-100">Project 4</a></li>
+                            <li><a href="project-portfolio.html" class="block rounded px-3 py-2 text-blue-700 dark:bg-black dark:text-white dark:hover:bg-black underline hover:bg-gray-100">Portfolio-website</a></li>
+                            <li><a href="project6.html" class="block rounded px-3 py-2 text-blue-700 dark:bg-black dark:text-white dark:hover:bg-black underline hover:bg-gray-100">Project 6</a></li>
+                        </ul>
+                    </li>
+
+                    <li>
+                        <a href="contact.html" class="block px-3 py-2 rounded-lg hover:bg-blue-500">Contact</a>
+                    </li>
+
+                    <button type="button" id="modus-knop" class="rounded-lg bg-gray-200 px-3 py-1 text-sm text-black hover:bg-gray-300 dark:bg-gray-700 dark:text-gray-100 dark:hover:bg-gray-600 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 dark:focus-visible:outline-blue-300">
+                    <svg class="size-6 hidden dark:block" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" ><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2.25m6.364.386-1.591 1.591M21 12h-2.25m-.386 6.364-1.591-1.591M12 18.75V21m-4.773-4.227-1.591 1.591M5.25 12H3m4.227-4.773L5.636 5.636M15.75 12a3.75 3.75 0 1 1-7.5 0 3.75 3.75 0 0 1 7.5 0Z" /></svg>
+                    
+                    <svg class="size-6 block dark:hidden" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" ><path stroke-linecap="round" stroke-linejoin="round" d="M21.752 15.002A9.72 9.72 0 0 1 18 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 0 0 3 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 0 0 9.002-5.998Z" /></svg></button>
+                </ul>
+
+            </nav>
+
+        </header>
+        <div class="grid grid-cols-1 gap-2 py-4 md:grid-cols-4">
+
+            <main class="md:col-span-3">
+                <section>
+                    <div id="lijst" class="mt-4 grid gap-6 sm:grid-cols-2 md:grid-cols-3"></div>
+                    <p id="melding" role="status" class="mt-4 text-gray-700">Projecten laden…</p>
+                    <div class="grid grid-cols-1 gap-4 md:grid-cols-3 mb-3"></div>
+
+                    <noscript>
+                        <p>Mijn projecten:</p>
+                        <ul class="mt-2 list-disc pl-6">
+                            <li><a href="project-webwizz.html" class="text-blue-700 underline dark:text-blue300">WebWizz</a></li>
+                            <li><a href="project2.html" class="text-blue-700 underline dark:text-blue300">Project 2</a></li>
+                            <li><a href="project3.html" class="text-blue-700 underline dark:text-blue300">Project 3</a></li>
+                            <li><a href="project4.html" class="text-blue-700 underline dark:text-blue300">Project 4</a></li>
+                            <li><a href="project-portfolio.html" class="text-blue-700 underline dark:text-blue300">Project-Portfolio</a></li>
+                            <li><a href="project6.html" class="text-blue-700 underline dark:text-blue300">Project 6</a></li>
+                        </ul>
+                    </noscript>
+                </section>
+
+            </main>
+
+            <aside class="bg-red-800 border border-black p-4 rounded-lg dark:bg-black dark:text-white">
+                <p class="leading-relaxed text-white">Welkom op mijn projectenoverzicht! Op deze pagina verzamel ik de opdrachten en realisaties waarmee ik mijn kennis uit de opleiding Systeem- en Netwerkbeheer aan de AP Hogeschool omzet in concrete resultaten.</p>
+                <p class="leading-relaxed text-white">Voor mij is een project de ideale manier om te testen of ik de leerstof echt beheers: pas wanneer je zelf een netwerk opbouwt, een server configureert of een webpagina vanaf nul codeert, zie je hoe alle onderdelen in elkaar grijpen. In het eerste semester ligt de focus op het leggen van een ijzersterk fundament. Dat zie je direct terug in mijn eerste projecten. Bij WebWizz dook ik in de opbouw en structuur van een computernetwerk, waarbij ik leerde hoe toestellen met elkaar communiceren en hoe je een betrouwbare verbinding opzet. Daarnaast vormt deze portfoliowebsite zelf een belangrijk leerproject, waarin ik mijn vaardigheden in HTML, CSS en gestructureerd webdesign toepas om mijn technische groei op een overzichtelijke manier te presenteren.</p>
+            </aside>
+
+        </div>
+
+        <footer class="flex flex-col gap-2 bg-gray-200 py-4 text-sm text-black rounded-lg dark:bg-black dark:text-white sm:flex-row sm:items-center sm:justify-between">
+            <p><small>&copy; <span data-jaar>2026</span> Jamaihro Stein</small></p>
+        </footer>
+    </div>
+    <template id="sjabloon">
+        <article class="rounded-lg border border-gray-300">
+        <img data-veld="afbeelding" src="images/placeholder.png" alt="" class="h-40 w-full rounded-t-lg object-cover">
+        <div class="p-4">
+            <h2 data-veld="titel" class="text-lg font-bold"></h2>
+            <p data-veld="samenvatting" class="mt-2 text-gray-700 dark:text-white"></p>
+            <a data-veld="link" href="#" class="mt-3 inline-block text-blue-700 underline dark:text-white"></a>
+        </div>
+        </article>
+    </template>
+</body>
+</html>
